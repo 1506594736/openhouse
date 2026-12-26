@@ -11,6 +11,39 @@
 #include "ohsign.h"
 #include "ohsign_key.h"   /* build/, from scripts/ohsign.py: the signing key (none: a test build) */
 
+#if BOARD_HAS_BUTTON
+#include "button.h"
+#define BUTTON_GPIO (BOARD_BUTTON_PORT ? NRF_P1 : NRF_P0)
+static button_state_t button;
+/* Diagnostic counters only. No action bindings or changes to the USB protocol. */
+static volatile struct {
+    uint32_t pin_config, down, clicks, doubles, holds, releases;
+} sw0_stats;
+
+static void button_init(void)
+{
+    BUTTON_GPIO->PIN_CNF[BOARD_BUTTON_PIN] =
+        (GPIO_PIN_CNF_DIR_Input << GPIO_PIN_CNF_DIR_Pos) |
+        (GPIO_PIN_CNF_INPUT_Connect << GPIO_PIN_CNF_INPUT_Pos) |
+        (BOARD_BUTTON_PULL << GPIO_PIN_CNF_PULL_Pos);
+    sw0_stats.pin_config = BUTTON_GPIO->PIN_CNF[BOARD_BUTTON_PIN];
+}
+
+static void button_poll(uint32_t now)
+{
+    static uint32_t last;
+    if (now == last) return;
+    last = now;
+    const uint8_t level = (BUTTON_GPIO->IN >> BOARD_BUTTON_PIN) & 1u;
+    const uint8_t events = button_sample(&button, now, level ^ BOARD_BUTTON_ACTIVE_LOW);
+    sw0_stats.down = button.down;
+    if (events & BUTTON_EVENT_CLICK) sw0_stats.clicks++;
+    if (events & BUTTON_EVENT_DOUBLE_CLICK) sw0_stats.doubles++;
+    if (events & BUTTON_EVENT_LONG_PRESS) sw0_stats.holds++;
+    if (events & BUTTON_EVENT_RELEASE) sw0_stats.releases++;
+}
+#endif
+
 #ifndef VARIANT_SD
 #error "build with -DVARIANT_SD=0 or 1"
 #endif
@@ -632,6 +665,9 @@ int main(void) {
 
     link_init();
     link_set_idle_hook(usb_service);
+#if BOARD_HAS_BUTTON
+    button_init();
+#endif
     if (link_compat()) usb_mode = USB_COMPAT;
 
     tud_init(0);                            /* tusb_init() is a no-op without CFG_TUSB_RHPORT0_MODE */
@@ -649,6 +685,9 @@ int main(void) {
 #endif
         hb_ms = ms_ticks;
         usb_task();
+#if BOARD_HAS_BUTTON
+        button_poll(ms_ticks);
+#endif
         failsafe_check();
         if (ms_ticks > 10000 && NRF_POWER->GPREGRET2 && !safe_mode) NRF_POWER->GPREGRET2 = 0;   /* stable: not a quick crash */
         if (!safe_mode) link_poll();        /* one TDMA cycle; services USB through usb_service() */
