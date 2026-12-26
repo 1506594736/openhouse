@@ -5,6 +5,11 @@
   "note": "SlimeVR receiver (UF2)",
   "soc": "nrf52833",
   "bootloader": "uf2",
+  "button": {
+    "pin": "P0.02",
+    "active_low": true,
+    "pull": "up"
+  },
   "led": {
     "pin": "P0.28",
     "active_low": false,

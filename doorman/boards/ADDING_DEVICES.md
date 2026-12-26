@@ -18,6 +18,7 @@ need a second file for that build too, like [generic840_sd.json](generic840_sd.j
 - `soc`: `nrf52840` or `nrf52833`
 - `bootloader`: `nordic_dfu` for Nordic's Open DFU, `uf2` for UF2 outputs for nRF52840 and `833_uf2` for UF2 outputs for nRF52833
 - `softdevice`: `true` if the bootloader keeps a SoftDevice
+- Optional `button` describes the user button wiring. NekoNya SW0 connects P0.02 to ground, so it uses `{"pin": "P0.02", "active_low": true, "pull": "up"}`. Use `up`, `down` or `none` for the internal pull. This definition alone does not configure the GPIO or assign any action.
 - `led`: `{"pin": "PIN_NUMBER", "active_low": ACTIVE_LOW}` PIN_NUMBER is the pin number of the LED, denoted as P0.06 for example. And ACTIVE_LOW is to set it as active low. if set to false, it will be active high. Optional `"rgb": ["R", "G", "B"]` adds a 3-pin RGB LED, or `"ws2812_spi": {"mosi": "P1.09", "sck": "P0.02"}` drives a single WS2812B LED over SPIM2. Don't define it if the board doesn't have an LED
 - `fem`: only for boards with a front-end amplifier, like the Holyiot. `ctx` and `crx` pins and the adio's `txpower`. Don't define it if your dongle doesn't have it
 - `regout0_3v0`: `true` if the board runs straight off USB and its LED is dim (like the PCA10059)
