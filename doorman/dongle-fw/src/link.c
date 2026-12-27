@@ -1401,7 +1401,8 @@ static void sy_heard(const uint8_t *p, int n, uint32_t ta)
   if (k < 0) k = old;
   sy_peer[k].base = nb; sy_peer[k].ms = ms_ticks; sy_peer[k].slot8 = p[28]; sy_peer[k].n = p[29]; sy_peer[k].flags = p[30];
   sy_peer[k].r8 = p[34];
-  if (nb < net_base) sy_near_ms = ms_ticks ? ms_ticks : 1;
+  /* (one without devices never leads: looking for it often only cost POLLs, for as long as it was plugged in) */
+  if (nb < net_base && p[29]) sy_near_ms = ms_ticks ? ms_ticks : 1;
   /* the leader's beacon: its next cycle starts 700 us after the beacon's start (its address - TX_ADDR_US - its
      own lag, p[33]) */
   if ((p[30] & DML_SYNC_F_LEAD) && nb < net_base && (sy_mode != SY_FOLLOW || nb == sy_root || nb < sy_root) && p[31] && p[32]) {
