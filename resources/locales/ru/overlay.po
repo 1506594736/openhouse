@@ -372,12 +372,6 @@ msgstr "Нет устройств"
 msgid "Serial"
 msgstr "Серийный №"
 
-#: apps/openhouse-overlay/ui.cpp:663
-#: apps/openhouse-overlay/ui.cpp:793
-#: apps/openhouse-overlay/ui.cpp:794
-msgid "Battery"
-msgstr "Заряд"
-
 #: apps/openhouse-overlay/ui.cpp:664
 msgid "Bases"
 msgstr "Станции"

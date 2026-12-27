@@ -94,6 +94,8 @@ struct SlotState {
   // Its link key with this dongle (firmware with link keys): 0 not said (older radio), 1 none, 2 exchanging,
   // 3 ok, 4 another dongle's (pair it again), 5 checking
   int key = 0;
+  int battery = -1;       // percent, -1 until the device reports it
+  bool charging = false;
   // Rates over the last second (-1 unknown)
   double pollsPerSec = 0, lossPercent = -1, crcPerSec = 0, timeoutsPerSec = 0, dupPerSec = 0;
   double framesPerSec = 0, kBytesPerSec = 0, airKBytesPerSec = 0, dropsPerSec = 0, resendsPerSec = 0;
@@ -366,6 +368,7 @@ class Dongle {
   void ReadPending(int timeoutMs);
   void OnReport(const uint8_t* r, int n);
   void OnFrame(int slot, const uint8_t* f, int n);
+  void OnBattery(int slot, uint8_t raw);
   void Poll(double now);
   void PollDiag(double now);
   void FinishDiag(double now);

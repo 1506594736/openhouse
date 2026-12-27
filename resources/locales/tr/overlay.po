@@ -371,12 +371,6 @@ msgstr "Cihaz yok"
 msgid "Serial"
 msgstr "Seri no"
 
-#: apps/openhouse-overlay/ui.cpp:663
-#: apps/openhouse-overlay/ui.cpp:793
-#: apps/openhouse-overlay/ui.cpp:794
-msgid "Battery"
-msgstr "Pil"
-
 #: apps/openhouse-overlay/ui.cpp:664
 msgid "Bases"
 msgstr "Base"

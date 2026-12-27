@@ -372,12 +372,6 @@ msgstr "デバイスがありません"
 msgid "Serial"
 msgstr "シリアル番号"
 
-#: apps/openhouse-overlay/ui.cpp:663
-#: apps/openhouse-overlay/ui.cpp:793
-#: apps/openhouse-overlay/ui.cpp:794
-msgid "Battery"
-msgstr "バッテリー"
-
 #: apps/openhouse-overlay/ui.cpp:664
 msgid "Bases"
 msgstr "BS 数"
