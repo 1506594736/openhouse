@@ -68,8 +68,8 @@ The installer reads each device's hardware id and picks the right image. A devic
 
 ## Flashing a dongle
 
-1. Open `openhouse-installer` and go to **Flash Firmware > Doorman > Dongle**.
-2. Pick your dongle.
+1. Open `openhouse-installer` and go to **Flash Firmware > Doorman > Flash Receiver**.
+2. Pick your dongle under **Dongle**. The Valve Index, NekoVR and Tundra receivers are under **Other Receivers**.
 3. Plug it in. If it doesn't show up by itself, put it into update mode as shown in the table above.
 4. The installer writes the firmware and checks that the dongle answers.
 
@@ -123,7 +123,7 @@ The Index has two radios inside. One of them gets Doorman, so the headset itself
 
 **Every tracker and controller you want to use with your Doorman dongle has to be flashed!**
 
-Go to **Flash Firmware > Doorman > Trackers & Controllers**.
+Go to **Flash Firmware > Doorman > Flash Controller/Tracker**.
 
 <img src="../images/installer-radio.png" alt="Wired or wireless" width="640">
 
