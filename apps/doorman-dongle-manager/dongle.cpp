@@ -830,6 +830,7 @@ void Dongle::PollRepeater(double now) {
       std::snprintf(b, sizeof b, "%08X", unsigned(Rd32(e + 4)));
       x.serial = Rd32(e + 4) ? b : "";
       x.board = e[12]; x.firmware = e[13] | e[14] << 8; x.state = e[16]; x.hearsMainRssi = e[15] ? -int(e[15]) : 0;
+      x.paired = z.data[41 + k] == 0 ? -1 : z.data[41 + k] == 1 ? 0 : 1;
     }
     for (int k = 0; k < kMaxRepeaters; ++k) {
       auto& s = state_.relaySats[k];
@@ -926,6 +927,7 @@ void Dongle::RepeaterBankUpdate(int satId, std::function<std::vector<uint8_t>(in
     for (int b = 0; b < 4; ++b) begin.push_back(uint8_t(crc >> (8 * b)));
     // it erases first, its radio stopped for seconds: it comes back and answers then
     auto r = RepeaterCommand(satId, begin, 30);
+    if (r.size() >= 3 && r[2] == 6) return fail(TR("it has its own devices, update it over USB"));
     if (r.size() < 3 || r[2] != 0) return fail("the repeater didn't start the update");
     constexpr uint32_t kChunk = 48;   // [0x41][seq][offset u32][n][n bytes] fits a relayed command
     for (uint32_t off = 0; off < size; off += kChunk) {

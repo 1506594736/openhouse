@@ -13,94 +13,98 @@ msgstr "Имя сохранено на донгле"
 msgid "the dongle didn't take the name"
 msgstr "донгл не принял имя"
 
-#: apps/doorman-dongle-manager/dongle.cpp:919
+#: apps/doorman-dongle-manager/dongle.cpp:920
 msgid "the repeater didn't answer (update its firmware by cable once)"
 msgstr "ретранслятор не ответил (один раз обновите его прошивку по кабелю)"
 
-#: apps/doorman-dongle-manager/dongle.cpp:946
+#: apps/doorman-dongle-manager/dongle.cpp:930
+msgid "it has its own devices, update it over USB"
+msgstr "у него есть свои устройства, обновите его по USB"
+
+#: apps/doorman-dongle-manager/dongle.cpp:948
 msgid "the new firmware didn't check out; it keeps its firmware"
 msgstr "новая прошивка не прошла проверку; осталась прежняя прошивка"
 
-#: apps/doorman-dongle-manager/dongle.cpp:947
+#: apps/doorman-dongle-manager/dongle.cpp:949
 msgid "Done: the repeater restarts with the new firmware"
 msgstr "Готово: ретранслятор перезапустится с новой прошивкой"
 
-#: apps/doorman-dongle-manager/dongle.cpp:1077
+#: apps/doorman-dongle-manager/dongle.cpp:1079
 msgid "Pairing stopped"
 msgstr "Сопряжение остановлено"
 
-#: apps/doorman-dongle-manager/dongle.cpp:1112
+#: apps/doorman-dongle-manager/dongle.cpp:1114
 msgid "Unpaired"
 msgstr "Сопряжение отменено"
 
-#: apps/doorman-dongle-manager/dongle.cpp:1136
+#: apps/doorman-dongle-manager/dongle.cpp:1138
 msgid "Renamed"
 msgstr "Переименовано"
 
-#: apps/doorman-dongle-manager/dongle.cpp:1144
+#: apps/doorman-dongle-manager/dongle.cpp:1146
 msgid "Every slot unpaired"
 msgstr "Все слоты отвязаны"
 
-#: apps/doorman-dongle-manager/dongle.cpp:1144
+#: apps/doorman-dongle-manager/dongle.cpp:1146
 #, c-format
 msgid "Slot %d unpaired"
 msgstr "Слот %d отвязан"
 
-#: apps/doorman-dongle-manager/dongle.cpp:1152
+#: apps/doorman-dongle-manager/dongle.cpp:1154
 #, c-format
 msgid "Power off sent to slot %d"
 msgstr "Команда выключения отправлена в слот %d"
 
-#: apps/doorman-dongle-manager/dongle.cpp:1162
+#: apps/doorman-dongle-manager/dongle.cpp:1164
 msgid "Nothing is on"
 msgstr ""
 
-#: apps/doorman-dongle-manager/dongle.cpp:1169
+#: apps/doorman-dongle-manager/dongle.cpp:1171
 #, c-format
 msgid "Turning off %d devices"
 msgstr ""
 
-#: apps/doorman-dongle-manager/dongle.cpp:1176
+#: apps/doorman-dongle-manager/dongle.cpp:1178
 msgid "Compatibility Mode on"
 msgstr ""
 
-#: apps/doorman-dongle-manager/dongle.cpp:1176
+#: apps/doorman-dongle-manager/dongle.cpp:1178
 msgid "Compatibility Mode off"
 msgstr ""
 
-#: apps/doorman-dongle-manager/dongle.cpp:1182
+#: apps/doorman-dongle-manager/dongle.cpp:1184
 msgid "the dongle refused it (update its firmware)"
 msgstr ""
 
-#: apps/doorman-dongle-manager/dongle.cpp:1184
+#: apps/doorman-dongle-manager/dongle.cpp:1186
 msgid "Compatibility Mode on, the dongle restarts"
 msgstr ""
 
-#: apps/doorman-dongle-manager/dongle.cpp:1184
+#: apps/doorman-dongle-manager/dongle.cpp:1186
 msgid "Compatibility Mode off, the dongle restarts"
 msgstr ""
 
-#: apps/doorman-dongle-manager/dongle.cpp:1474
+#: apps/doorman-dongle-manager/dongle.cpp:1476
 msgid "Dongle restarting"
 msgstr "Перезапуск донгла"
 
-#: apps/doorman-dongle-manager/dongle.cpp:1481
+#: apps/doorman-dongle-manager/dongle.cpp:1483
 msgid "Dongle in update mode"
 msgstr "Донгл в режиме обновления"
 
-#: apps/doorman-dongle-manager/dongle.cpp:1497
+#: apps/doorman-dongle-manager/dongle.cpp:1499
 msgid "writing failed"
 msgstr "ошибка записи"
 
-#: apps/doorman-dongle-manager/dongle.cpp:1501
+#: apps/doorman-dongle-manager/dongle.cpp:1503
 msgid "Done: the dongle restarts with the new firmware"
 msgstr "Готово: донгл перезапустится с новой прошивкой"
 
-#: apps/doorman-dongle-manager/dongle.cpp:1534
+#: apps/doorman-dongle-manager/dongle.cpp:1536
 msgid "it's paired with another dongle's key: pair it again, then it updates"
 msgstr "сопряжено с ключом другого донгла: выполните сопряжение заново, и оно обновится"
 
-#: apps/doorman-dongle-manager/dongle.cpp:1539
+#: apps/doorman-dongle-manager/dongle.cpp:1541
 msgid "the device didn't answer (is it on?)"
 msgstr "устройство не ответило (оно включено?)"
 

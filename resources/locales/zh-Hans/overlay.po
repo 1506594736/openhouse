@@ -172,8 +172,8 @@ msgid "%s failed"
 msgstr "%s 失败"
 
 #: apps/openhouse-overlay/ui.cpp:298
-#: apps/openhouse-overlay/ui.cpp:2332
-#: apps/openhouse-overlay/ui.cpp:2608
+#: apps/openhouse-overlay/ui.cpp:2333
+#: apps/openhouse-overlay/ui.cpp:2609
 msgid "Your height"
 msgstr "你的身高"
 
@@ -206,8 +206,8 @@ msgstr "重置房间"
 
 #: apps/openhouse-overlay/ui.cpp:349
 #: apps/openhouse-overlay/ui.cpp:371
-#: apps/openhouse-overlay/ui.cpp:2202
-#: apps/openhouse-overlay/ui.cpp:2234
+#: apps/openhouse-overlay/ui.cpp:2203
+#: apps/openhouse-overlay/ui.cpp:2235
 msgid "Tracker estimation"
 msgstr "追踪器估算"
 
@@ -224,17 +224,17 @@ msgid "Dongles"
 msgstr "接收器"
 
 #: apps/openhouse-overlay/ui.cpp:371
-#: apps/openhouse-overlay/ui.cpp:1712
+#: apps/openhouse-overlay/ui.cpp:1713
 msgid "Room map"
 msgstr "房间地图"
 
 #: apps/openhouse-overlay/ui.cpp:372
-#: apps/openhouse-overlay/ui.cpp:1785
+#: apps/openhouse-overlay/ui.cpp:1786
 msgid "Settings"
 msgstr "设置"
 
 #: apps/openhouse-overlay/ui.cpp:372
-#: apps/openhouse-overlay/ui.cpp:1839
+#: apps/openhouse-overlay/ui.cpp:1840
 msgid "Debug"
 msgstr "调试"
 
@@ -338,13 +338,13 @@ msgid "Room: %s (%d / %d placed)"
 msgstr "房间：%s（已放置 %d / %d）"
 
 #: apps/openhouse-overlay/ui.cpp:639
-#: apps/openhouse-overlay/ui.cpp:1732
-#: apps/openhouse-overlay/ui.cpp:2171
+#: apps/openhouse-overlay/ui.cpp:1733
+#: apps/openhouse-overlay/ui.cpp:2172
 msgid "Ready"
 msgstr "就绪"
 
 #: apps/openhouse-overlay/ui.cpp:639
-#: apps/openhouse-overlay/ui.cpp:1732
+#: apps/openhouse-overlay/ui.cpp:1733
 msgid "Learning"
 msgstr "学习中"
 
@@ -502,7 +502,7 @@ msgid "Power off %s"
 msgstr "关闭 %s"
 
 #: apps/openhouse-overlay/ui.cpp:851
-#: apps/openhouse-overlay/ui.cpp:1820
+#: apps/openhouse-overlay/ui.cpp:1821
 msgid "Enabled"
 msgstr "已启用"
 
@@ -934,19 +934,19 @@ msgid "No dongles"
 msgstr "没有接收器"
 
 #: apps/openhouse-overlay/ui.cpp:1464
-#: apps/openhouse-overlay/ui.cpp:1692
-#: apps/openhouse-overlay/ui.cpp:1703
+#: apps/openhouse-overlay/ui.cpp:1693
+#: apps/openhouse-overlay/ui.cpp:1704
 msgid "Pair"
 msgstr "配对"
 
 #: apps/openhouse-overlay/ui.cpp:1464
-#: apps/openhouse-overlay/ui.cpp:1693
+#: apps/openhouse-overlay/ui.cpp:1694
 #, c-format
 msgid "Pairing on %s"
 msgstr "正在 %s 上配对"
 
 #: apps/openhouse-overlay/ui.cpp:1465
-#: apps/openhouse-overlay/ui.cpp:1705
+#: apps/openhouse-overlay/ui.cpp:1706
 msgid "Hold the device's power button until it blinks"
 msgstr "按住设备的电源按钮，直到它开始闪烁"
 
@@ -968,751 +968,755 @@ msgid "%s   repeater###card"
 msgstr "%s   中继器###card"
 
 #: apps/openhouse-overlay/ui.cpp:1528
-#: apps/openhouse-overlay/ui.cpp:1637
+#: apps/openhouse-overlay/ui.cpp:1638
 #, c-format
 msgid "%s   %d connected, %.1f kB/s###card"
 msgstr "%s   已连接 %d 个，%.1f kB/s###card"
 
 #: apps/openhouse-overlay/ui.cpp:1529
-#: apps/openhouse-overlay/ui.cpp:1638
+#: apps/openhouse-overlay/ui.cpp:1639
 #, c-format
 msgid "%s   none connected###card"
 msgstr "%s   无连接###card"
 
 #: apps/openhouse-overlay/ui.cpp:1534
+msgid "Working as a repeater. Pair a device to use it as a dongle"
+msgstr "正在作为中继器工作,配对一个设备即可将其用作接收器"
+
+#: apps/openhouse-overlay/ui.cpp:1535
 msgid "Working as a repeater. Turn on a paired device to use it as a dongle"
 msgstr "正在作为中继器工作,开启其已配对设备即可将其用作接收器"
 
-#: apps/openhouse-overlay/ui.cpp:1535
+#: apps/openhouse-overlay/ui.cpp:1536
 msgid "Set up as a repeater."
 msgstr "已设置为中继器"
 
-#: apps/openhouse-overlay/ui.cpp:1554
-#: apps/openhouse-overlay/ui.cpp:1679
+#: apps/openhouse-overlay/ui.cpp:1555
+#: apps/openhouse-overlay/ui.cpp:1680
 msgid "Connecting"
 msgstr "正在连接"
 
-#: apps/openhouse-overlay/ui.cpp:1556
-#: apps/openhouse-overlay/ui.cpp:1681
+#: apps/openhouse-overlay/ui.cpp:1557
+#: apps/openhouse-overlay/ui.cpp:1682
 #, c-format
 msgid "Slot %d\n%d dBm at the dongle, %d at the device\n%.1f kB/s"
 msgstr "插槽 %d\n接收器 %d dBm，设备 %d dBm\n%.1f kB/s"
 
-#: apps/openhouse-overlay/ui.cpp:1558
+#: apps/openhouse-overlay/ui.cpp:1559
 #, c-format
 msgid "\n%.1f drops/s"
 msgstr "\n%.1f 次丢包/秒"
 
-#: apps/openhouse-overlay/ui.cpp:1560
+#: apps/openhouse-overlay/ui.cpp:1561
 #, c-format
 msgid "\n%.0f answers/s from a repeater (%.0f%%)"
 msgstr "\n经中继器应答 %.0f 次/秒（%.0f%%）"
 
-#: apps/openhouse-overlay/ui.cpp:1561
+#: apps/openhouse-overlay/ui.cpp:1562
 #, c-format
 msgid "\nLoss without repeaters %.1f%%"
 msgstr "\n无中继器时丢包 %.1f%%"
 
-#: apps/openhouse-overlay/ui.cpp:1562
+#: apps/openhouse-overlay/ui.cpp:1563
 #, c-format
 msgid "\nRadio %08X%s"
 msgstr "\n射频 %08X%s"
 
-#: apps/openhouse-overlay/ui.cpp:1562
+#: apps/openhouse-overlay/ui.cpp:1563
 msgid ", needs an update"
 msgstr ",需要更新"
 
-#: apps/openhouse-overlay/ui.cpp:1578
-#: apps/openhouse-overlay/ui.cpp:1700
+#: apps/openhouse-overlay/ui.cpp:1579
+#: apps/openhouse-overlay/ui.cpp:1701
 #, c-format
 msgid "%d empty"
 msgstr "%d 个空插槽"
 
-#: apps/openhouse-overlay/ui.cpp:1584
+#: apps/openhouse-overlay/ui.cpp:1585
 #, c-format
 msgid "Firmware %04X, needs an update"
 msgstr "固件 %04X，需要更新"
 
-#: apps/openhouse-overlay/ui.cpp:1590
+#: apps/openhouse-overlay/ui.cpp:1591
 msgid "Valve and HTC dongles"
 msgstr "Valve 和 HTC 接收器"
 
-#: apps/openhouse-overlay/ui.cpp:1659
+#: apps/openhouse-overlay/ui.cpp:1660
 #, c-format
 msgid "%s\n%d of %d devices on\nFirmware %04X"
 msgstr "%s\n%d / %d 个设备开启\n固件 %04X"
 
-#: apps/openhouse-overlay/ui.cpp:1704
+#: apps/openhouse-overlay/ui.cpp:1705
 msgid "Pairing on the Tundra Receiver"
 msgstr "在 Tundra 接收器上配对"
 
-#: apps/openhouse-overlay/ui.cpp:1704
+#: apps/openhouse-overlay/ui.cpp:1705
 msgid "Pairing on the NekoVR Receiver"
 msgstr "正在 NekoVR Receiver 上配对"
 
-#: apps/openhouse-overlay/ui.cpp:1707
+#: apps/openhouse-overlay/ui.cpp:1708
 msgid "Firmware needs an update"
 msgstr "固件需要更新"
 
-#: apps/openhouse-overlay/ui.cpp:1731
+#: apps/openhouse-overlay/ui.cpp:1732
 msgid "No base stations seen"
 msgstr "未检测到基站"
 
-#: apps/openhouse-overlay/ui.cpp:1732
+#: apps/openhouse-overlay/ui.cpp:1733
 #, c-format
 msgid "%s: %d / %d base stations placed"
 msgstr "%s：已放置 %d / %d 个基站"
 
-#: apps/openhouse-overlay/ui.cpp:1742
 #: apps/openhouse-overlay/ui.cpp:1743
+#: apps/openhouse-overlay/ui.cpp:1744
 msgid "Level the view"
 msgstr "调平房间"
 
-#: apps/openhouse-overlay/ui.cpp:1746
+#: apps/openhouse-overlay/ui.cpp:1747
 msgid "Turns SteamVR's room to the level openhouse measures from gravity"
 msgstr "根据 openhouse 的测量结果调平 SteamVR 的房间"
 
-#: apps/openhouse-overlay/ui.cpp:1746
-#: apps/openhouse-overlay/ui.cpp:1758
+#: apps/openhouse-overlay/ui.cpp:1747
+#: apps/openhouse-overlay/ui.cpp:1759
 msgid "The room isn't ready yet"
 msgstr "房间尚未就绪"
 
-#: apps/openhouse-overlay/ui.cpp:1751
-#: apps/openhouse-overlay/ui.cpp:1753
-#: apps/openhouse-overlay/ui.cpp:1765
-#: apps/openhouse-overlay/ui.cpp:1765
+#: apps/openhouse-overlay/ui.cpp:1752
+#: apps/openhouse-overlay/ui.cpp:1754
+#: apps/openhouse-overlay/ui.cpp:1766
+#: apps/openhouse-overlay/ui.cpp:1766
 msgid "Calibrate floor"
 msgstr "校准地面"
 
-#: apps/openhouse-overlay/ui.cpp:1757
+#: apps/openhouse-overlay/ui.cpp:1758
 msgid "Use SteamVR's Room Setup instead"
 msgstr "改用 SteamVR 的房间设置"
 
-#: apps/openhouse-overlay/ui.cpp:1768
+#: apps/openhouse-overlay/ui.cpp:1769
 msgid "Put your controllers on the floor"
 msgstr "将控制器放在地面上"
 
-#: apps/openhouse-overlay/ui.cpp:1802
+#: apps/openhouse-overlay/ui.cpp:1803
 #, c-format
 msgid "%.0f ms"
 msgstr "%.0f ms"
 
-#: apps/openhouse-overlay/ui.cpp:1806
+#: apps/openhouse-overlay/ui.cpp:1807
 msgid "Output"
 msgstr "输出"
 
-#: apps/openhouse-overlay/ui.cpp:1807
+#: apps/openhouse-overlay/ui.cpp:1808
 msgid "Position smoothing"
 msgstr "位置平滑"
 
-#: apps/openhouse-overlay/ui.cpp:1807
 #: apps/openhouse-overlay/ui.cpp:1808
+#: apps/openhouse-overlay/ui.cpp:1809
 msgid "Higher is steadier, lower reacts faster"
 msgstr "数值越高越稳定，越低反应越快"
 
-#: apps/openhouse-overlay/ui.cpp:1808
+#: apps/openhouse-overlay/ui.cpp:1809
 msgid "Rotation smoothing"
 msgstr "旋转平滑"
 
-#: apps/openhouse-overlay/ui.cpp:1809
+#: apps/openhouse-overlay/ui.cpp:1810
 msgid "Acceleration prediction"
 msgstr "加速度预测"
 
-#: apps/openhouse-overlay/ui.cpp:1809
+#: apps/openhouse-overlay/ui.cpp:1810
 msgid "Less lag on fast moves"
 msgstr "快速移动时更跟手"
 
-#: apps/openhouse-overlay/ui.cpp:1811
+#: apps/openhouse-overlay/ui.cpp:1812
 msgid "Hide lost controllers and trackers"
 msgstr "隐藏丢失追踪的控制器和追踪器"
 
-#: apps/openhouse-overlay/ui.cpp:1811
+#: apps/openhouse-overlay/ui.cpp:1812
 msgid "Off keeps them where they were last seen"
 msgstr "关闭时保持在最后看到的位置"
 
-#: apps/openhouse-overlay/ui.cpp:1813
+#: apps/openhouse-overlay/ui.cpp:1814
 msgid "Hide after"
 msgstr "隐藏延迟"
 
-#: apps/openhouse-overlay/ui.cpp:1813
+#: apps/openhouse-overlay/ui.cpp:1814
 msgid "Short dropouts don't make them blink out"
 msgstr "短暂丢失时不会闪烁消失"
 
-#: apps/openhouse-overlay/ui.cpp:1815
+#: apps/openhouse-overlay/ui.cpp:1816
 msgid "Show repeaters in SteamVR"
 msgstr "在 SteamVR 中显示中继器"
 
-#: apps/openhouse-overlay/ui.cpp:1815
-#: apps/openhouse-overlay/ui.cpp:1832
+#: apps/openhouse-overlay/ui.cpp:1816
+#: apps/openhouse-overlay/ui.cpp:1833
 msgid "Restart SteamVR after changing it"
 msgstr "更改此项需重启 SteamVR"
 
-#: apps/openhouse-overlay/ui.cpp:1817
+#: apps/openhouse-overlay/ui.cpp:1818
 msgid "Index controllers"
 msgstr "Index 控制器"
 
-#: apps/openhouse-overlay/ui.cpp:1818
+#: apps/openhouse-overlay/ui.cpp:1819
 msgid "Experimental Index finger tracking"
 msgstr "实验性 Index 手指追踪"
 
-#: apps/openhouse-overlay/ui.cpp:1818
+#: apps/openhouse-overlay/ui.cpp:1819
 msgid "Smoother fingers that spread apart"
 msgstr "手指更流畅，并能张开"
 
-#: apps/openhouse-overlay/ui.cpp:1819
+#: apps/openhouse-overlay/ui.cpp:1820
 msgid "Mixed basestations (experimental)"
 msgstr "混合基站（实验性）"
 
-#: apps/openhouse-overlay/ui.cpp:1823
+#: apps/openhouse-overlay/ui.cpp:1824
 msgid "Controllers use both kinds"
 msgstr "控制器使用两种基站"
 
-#: apps/openhouse-overlay/ui.cpp:1824
+#: apps/openhouse-overlay/ui.cpp:1825
 msgid "Trackers use both kinds"
 msgstr "追踪器使用两种基站"
 
-#: apps/openhouse-overlay/ui.cpp:1825
+#: apps/openhouse-overlay/ui.cpp:1826
 msgid "Headset times the 2.0 stations"
 msgstr "头显为 2.0 基站授时"
 
-#: apps/openhouse-overlay/ui.cpp:1825
+#: apps/openhouse-overlay/ui.cpp:1826
 msgid "Fewer blips"
 msgstr "减少波动"
 
-#: apps/openhouse-overlay/ui.cpp:1826
+#: apps/openhouse-overlay/ui.cpp:1827
 msgid "Rotor reference"
 msgstr "转子参考值"
 
-#: apps/openhouse-overlay/ui.cpp:1826
+#: apps/openhouse-overlay/ui.cpp:1827
 msgid "The headset measures the 2.0 rotor wobble for the other devices"
 msgstr "头显为其他设备测量 2.0 转子的抖动"
 
-#: apps/openhouse-overlay/ui.cpp:1827
+#: apps/openhouse-overlay/ui.cpp:1828
 msgid "1.0 as fallback only"
 msgstr "仅将 1.0 基站作为备用"
 
-#: apps/openhouse-overlay/ui.cpp:1827
+#: apps/openhouse-overlay/ui.cpp:1828
 msgid "Use 1.0 light only when 2.0 doesn't see a device well"
 msgstr "仅在 2.0 无法良好看到设备时使用 1.0"
 
-#: apps/openhouse-overlay/ui.cpp:1830
+#: apps/openhouse-overlay/ui.cpp:1831
 msgid "Room"
 msgstr "房间"
 
-#: apps/openhouse-overlay/ui.cpp:1832
+#: apps/openhouse-overlay/ui.cpp:1833
 msgid "Use SteamVR's rooms"
 msgstr "使用 SteamVR 的房间"
 
-#: apps/openhouse-overlay/ui.cpp:1834
-#: apps/openhouse-overlay/ui.cpp:1869
+#: apps/openhouse-overlay/ui.cpp:1835
+#: apps/openhouse-overlay/ui.cpp:1870
 msgid "Updates"
 msgstr "更新"
 
-#: apps/openhouse-overlay/ui.cpp:1835
+#: apps/openhouse-overlay/ui.cpp:1836
 msgid "Disable openhouse updates"
 msgstr "禁用 openhouse 更新"
 
-#: apps/openhouse-overlay/ui.cpp:1866
+#: apps/openhouse-overlay/ui.cpp:1867
 #, c-format
 msgid "Version: v%s"
 msgstr "版本：v%s"
 
-#: apps/openhouse-overlay/ui.cpp:1868
+#: apps/openhouse-overlay/ui.cpp:1869
 #, c-format
 msgid "Driver: %s"
 msgstr "驱动：%s"
 
-#: apps/openhouse-overlay/ui.cpp:1870
+#: apps/openhouse-overlay/ui.cpp:1871
 msgid "Disabled (OPENHOUSE_NO_UPDATE_CHECK)"
 msgstr "已禁用（OPENHOUSE_NO_UPDATE_CHECK）"
 
-#: apps/openhouse-overlay/ui.cpp:1871
+#: apps/openhouse-overlay/ui.cpp:1872
 msgid "Off in Settings"
 msgstr "已在设置中关闭"
 
-#: apps/openhouse-overlay/ui.cpp:1872
+#: apps/openhouse-overlay/ui.cpp:1873
 msgid "Checking..."
 msgstr "正在检查…"
 
-#: apps/openhouse-overlay/ui.cpp:1873
+#: apps/openhouse-overlay/ui.cpp:1874
 msgid "Couldn't check"
 msgstr "无法检查"
 
-#: apps/openhouse-overlay/ui.cpp:1874
+#: apps/openhouse-overlay/ui.cpp:1875
 #, c-format
 msgid "Update available: %s"
 msgstr "有可用更新：%s"
 
-#: apps/openhouse-overlay/ui.cpp:1875
+#: apps/openhouse-overlay/ui.cpp:1876
 #, c-format
 msgid "Can't compare this build with %s"
 msgstr "无法将此版本与 %s 比较"
 
-#: apps/openhouse-overlay/ui.cpp:1879
+#: apps/openhouse-overlay/ui.cpp:1880
 msgid "Check"
 msgstr "检查"
 
-#: apps/openhouse-overlay/ui.cpp:1887
+#: apps/openhouse-overlay/ui.cpp:1888
 msgid "Open GitHub Releases"
 msgstr "打开 GitHub Releases页面"
 
-#: apps/openhouse-overlay/ui.cpp:1890
+#: apps/openhouse-overlay/ui.cpp:1891
 msgid "Quit"
 msgstr "退出"
 
-#: apps/openhouse-overlay/ui.cpp:1902
+#: apps/openhouse-overlay/ui.cpp:1903
 msgid "Chest"
 msgstr "胸部"
 
-#: apps/openhouse-overlay/ui.cpp:1902
+#: apps/openhouse-overlay/ui.cpp:1903
 msgid "Waist"
 msgstr "腰部"
 
-#: apps/openhouse-overlay/ui.cpp:1903
+#: apps/openhouse-overlay/ui.cpp:1904
 msgid "Left elbow"
 msgstr "左手肘"
 
-#: apps/openhouse-overlay/ui.cpp:1903
+#: apps/openhouse-overlay/ui.cpp:1904
 msgid "Right elbow"
 msgstr "右手肘"
 
-#: apps/openhouse-overlay/ui.cpp:1904
+#: apps/openhouse-overlay/ui.cpp:1905
 msgid "Left hand"
 msgstr "左手"
 
-#: apps/openhouse-overlay/ui.cpp:1904
+#: apps/openhouse-overlay/ui.cpp:1905
 msgid "Right hand"
 msgstr "右手"
 
-#: apps/openhouse-overlay/ui.cpp:1905
+#: apps/openhouse-overlay/ui.cpp:1906
 msgid "Left knee"
 msgstr "左膝"
 
-#: apps/openhouse-overlay/ui.cpp:1905
+#: apps/openhouse-overlay/ui.cpp:1906
 msgid "Right knee"
 msgstr "右膝"
 
-#: apps/openhouse-overlay/ui.cpp:1906
+#: apps/openhouse-overlay/ui.cpp:1907
 msgid "Left foot"
 msgstr "左脚"
 
-#: apps/openhouse-overlay/ui.cpp:1906
+#: apps/openhouse-overlay/ui.cpp:1907
 msgid "Right foot"
 msgstr "右脚"
 
-#: apps/openhouse-overlay/ui.cpp:1916
-#: apps/openhouse-overlay/ui.cpp:2003
+#: apps/openhouse-overlay/ui.cpp:1917
+#: apps/openhouse-overlay/ui.cpp:2004
 msgid "No role"
 msgstr "无角色"
 
-#: apps/openhouse-overlay/ui.cpp:1925
-msgid "just now"
-msgstr ""
-
 #: apps/openhouse-overlay/ui.cpp:1926
-#, c-format
-msgid "%.0f min ago"
+msgid "just now"
 msgstr ""
 
 #: apps/openhouse-overlay/ui.cpp:1927
 #, c-format
+msgid "%.0f min ago"
+msgstr ""
+
+#: apps/openhouse-overlay/ui.cpp:1928
+#, c-format
 msgid "%.0f h ago"
 msgstr ""
 
-#: apps/openhouse-overlay/ui.cpp:1968
+#: apps/openhouse-overlay/ui.cpp:1969
 msgid "Tracker estimation on"
 msgstr "追踪器估算已开启"
 
-#: apps/openhouse-overlay/ui.cpp:1968
+#: apps/openhouse-overlay/ui.cpp:1969
 msgid "Tracker estimation off"
 msgstr "追踪器估算已关闭"
 
-#: apps/openhouse-overlay/ui.cpp:2000
+#: apps/openhouse-overlay/ui.cpp:2001
 #, c-format
 msgid "Role of %s"
 msgstr "%s 的角色"
 
-#: apps/openhouse-overlay/ui.cpp:2042
+#: apps/openhouse-overlay/ui.cpp:2043
 #, c-format
 msgid "Not used, %s has this role"
 msgstr "未使用，%s 已有这个角色"
 
-#: apps/openhouse-overlay/ui.cpp:2045
+#: apps/openhouse-overlay/ui.cpp:2046
 msgid "Covered, estimated"
 msgstr ""
 
-#: apps/openhouse-overlay/ui.cpp:2131
+#: apps/openhouse-overlay/ui.cpp:2132
 msgid "Covered trackers are kept"
 msgstr "被遮挡的追踪器会保持"
 
-#: apps/openhouse-overlay/ui.cpp:2131
+#: apps/openhouse-overlay/ui.cpp:2132
 msgid "Turned off"
 msgstr "已关闭"
 
-#: apps/openhouse-overlay/ui.cpp:2132
+#: apps/openhouse-overlay/ui.cpp:2133
 msgid "No trackers connected"
 msgstr "没有连接追踪器"
 
-#: apps/openhouse-overlay/ui.cpp:2133
+#: apps/openhouse-overlay/ui.cpp:2134
 msgid "No roles yet, trackers only stay in place"
 msgstr "还没有角色，追踪器只会停在原地"
 
-#: apps/openhouse-overlay/ui.cpp:2135
+#: apps/openhouse-overlay/ui.cpp:2136
 msgid "Waist assignment is pending"
 msgstr ""
 
-#: apps/openhouse-overlay/ui.cpp:2136
+#: apps/openhouse-overlay/ui.cpp:2137
 #, c-format
 msgid "%d of %d trackers have a role"
 msgstr "%d / %d 个追踪器有角色"
 
-#: apps/openhouse-overlay/ui.cpp:2137
+#: apps/openhouse-overlay/ui.cpp:2138
 msgid "Headset found"
 msgstr "找到头显"
 
-#: apps/openhouse-overlay/ui.cpp:2138
+#: apps/openhouse-overlay/ui.cpp:2139
 msgid "Using your streamed headset"
 msgstr "使用串流头显"
 
-#: apps/openhouse-overlay/ui.cpp:2139
+#: apps/openhouse-overlay/ui.cpp:2140
 msgid "No headset, the chest, waist and arms won't move"
 msgstr "没有头显，胸部、腰部和手臂不会动"
 
-#: apps/openhouse-overlay/ui.cpp:2141
+#: apps/openhouse-overlay/ui.cpp:2142
 msgid "Knees need a waist tracker to move"
 msgstr "膝盖需要腰部追踪器才能动"
 
-#: apps/openhouse-overlay/ui.cpp:2143
+#: apps/openhouse-overlay/ui.cpp:2144
 msgid "Feet need a knee or waist tracker to move"
 msgstr "脚需要膝盖或腰部追踪器才能动"
 
-#: apps/openhouse-overlay/ui.cpp:2145
+#: apps/openhouse-overlay/ui.cpp:2146
 msgid "Two trackers share a role"
 msgstr "两个追踪器角色相同"
 
-#: apps/openhouse-overlay/ui.cpp:2148
+#: apps/openhouse-overlay/ui.cpp:2149
 msgid "VRChat's logs not found"
 msgstr ""
 
-#: apps/openhouse-overlay/ui.cpp:2150
+#: apps/openhouse-overlay/ui.cpp:2151
 #, c-format
 msgid "Calibrated in VRChat %s"
 msgstr ""
 
-#: apps/openhouse-overlay/ui.cpp:2152
-#: apps/openhouse-overlay/ui.cpp:2506
+#: apps/openhouse-overlay/ui.cpp:2153
+#: apps/openhouse-overlay/ui.cpp:2507
 msgid "Calibrate FBT in VRChat"
 msgstr ""
 
-#: apps/openhouse-overlay/ui.cpp:2153
+#: apps/openhouse-overlay/ui.cpp:2154
 msgid "If you're having problems, check if IK Debug is enabled in Settings > Tracking & IK > IK Debug Logging"
 msgstr ""
 
-#: apps/openhouse-overlay/ui.cpp:2157
-#: apps/openhouse-overlay/ui.cpp:2541
-#: apps/openhouse-overlay/ui.cpp:2575
+#: apps/openhouse-overlay/ui.cpp:2158
+#: apps/openhouse-overlay/ui.cpp:2542
+#: apps/openhouse-overlay/ui.cpp:2576
 msgid "Legs measured"
 msgstr ""
 
-#: apps/openhouse-overlay/ui.cpp:2158
+#: apps/openhouse-overlay/ui.cpp:2159
 msgid "Stand up straight once to measure your legs"
 msgstr ""
 
-#: apps/openhouse-overlay/ui.cpp:2161
-#: apps/openhouse-overlay/ui.cpp:2330
-#: apps/openhouse-overlay/ui.cpp:2538
+#: apps/openhouse-overlay/ui.cpp:2162
+#: apps/openhouse-overlay/ui.cpp:2331
+#: apps/openhouse-overlay/ui.cpp:2539
 #, c-format
 msgid "Height %.0f cm from VRChat"
 msgstr ""
 
-#: apps/openhouse-overlay/ui.cpp:2162
+#: apps/openhouse-overlay/ui.cpp:2163
 #, c-format
 msgid "Height %.0f cm"
 msgstr "身高 %.0f cm"
 
-#: apps/openhouse-overlay/ui.cpp:2171
+#: apps/openhouse-overlay/ui.cpp:2172
 msgid "Almost ready"
 msgstr "快好了"
 
-#: apps/openhouse-overlay/ui.cpp:2171
+#: apps/openhouse-overlay/ui.cpp:2172
 msgid "Not ready yet"
 msgstr "还没准备好"
 
-#: apps/openhouse-overlay/ui.cpp:2205
+#: apps/openhouse-overlay/ui.cpp:2206
 msgid "Enable to get started"
 msgstr "开启后开始使用"
 
-#: apps/openhouse-overlay/ui.cpp:2222
-#: apps/openhouse-overlay/ui.cpp:2385
+#: apps/openhouse-overlay/ui.cpp:2223
+#: apps/openhouse-overlay/ui.cpp:2386
 msgid "Enable"
 msgstr "开启"
 
-#: apps/openhouse-overlay/ui.cpp:2237
+#: apps/openhouse-overlay/ui.cpp:2238
 msgid "Disable"
 msgstr "关闭"
 
-#: apps/openhouse-overlay/ui.cpp:2245
+#: apps/openhouse-overlay/ui.cpp:2246
 msgid "Keeps trackers that lose tracking, like under a blanket, and moves them with your body."
 msgstr "保持失去追踪的追踪器，比如在被子下面，并让它们跟着身体动。"
 
-#: apps/openhouse-overlay/ui.cpp:2259
+#: apps/openhouse-overlay/ui.cpp:2260
 msgid "TRACKERS"
 msgstr "追踪器"
 
-#: apps/openhouse-overlay/ui.cpp:2261
+#: apps/openhouse-overlay/ui.cpp:2262
 msgid "Waiting for VRChat calibration"
 msgstr ""
 
-#: apps/openhouse-overlay/ui.cpp:2261
+#: apps/openhouse-overlay/ui.cpp:2262
 msgid "Turn your trackers on to see them here"
 msgstr "打开追踪器后会显示在这里"
 
-#: apps/openhouse-overlay/ui.cpp:2264
+#: apps/openhouse-overlay/ui.cpp:2265
 msgid "Move a tracker to find it, it lights up here."
 msgstr "动一下追踪器，它会在这里亮起。"
 
-#: apps/openhouse-overlay/ui.cpp:2279
-#: apps/openhouse-overlay/ui.cpp:2287
+#: apps/openhouse-overlay/ui.cpp:2280
+#: apps/openhouse-overlay/ui.cpp:2288
 msgid "BODY"
 msgstr "身体"
 
-#: apps/openhouse-overlay/ui.cpp:2305
+#: apps/openhouse-overlay/ui.cpp:2306
 msgid "OPTIONS"
 msgstr "选项"
 
-#: apps/openhouse-overlay/ui.cpp:2322
+#: apps/openhouse-overlay/ui.cpp:2323
 msgid "Move covered body"
 msgstr "移动被遮挡的身体"
 
-#: apps/openhouse-overlay/ui.cpp:2322
+#: apps/openhouse-overlay/ui.cpp:2323
 msgid "A covered chest, waist, knee or foot moves with the joint above it"
 msgstr "被遮挡的胸、腰、膝盖或脚跟着上面的关节动"
 
-#: apps/openhouse-overlay/ui.cpp:2323
-#: apps/openhouse-overlay/ui.cpp:2478
+#: apps/openhouse-overlay/ui.cpp:2324
+#: apps/openhouse-overlay/ui.cpp:2479
 msgid "Roles from VRChat"
 msgstr ""
 
-#: apps/openhouse-overlay/ui.cpp:2323
+#: apps/openhouse-overlay/ui.cpp:2324
 msgid "Roles, height and legs come from your FBT calibration in VRChat"
 msgstr ""
 
-#: apps/openhouse-overlay/ui.cpp:2324
+#: apps/openhouse-overlay/ui.cpp:2325
 msgid "Move covered arms"
 msgstr "移动被遮挡的手臂"
 
-#: apps/openhouse-overlay/ui.cpp:2324
+#: apps/openhouse-overlay/ui.cpp:2325
 msgid "A covered elbow, hand or controller moves with the joint above it"
 msgstr "被遮挡的手肘、手或控制器跟着上面的关节动"
 
-#: apps/openhouse-overlay/ui.cpp:2325
+#: apps/openhouse-overlay/ui.cpp:2326
 msgid "Keep covered controllers"
 msgstr "保持被遮挡的控制器"
 
-#: apps/openhouse-overlay/ui.cpp:2325
+#: apps/openhouse-overlay/ui.cpp:2326
 msgid "Controllers are kept the same way"
 msgstr "控制器也一样保持"
 
-#: apps/openhouse-overlay/ui.cpp:2332
+#: apps/openhouse-overlay/ui.cpp:2333
 msgid "Sizes your shoulders and arms. It's measured when you stand up straight in VR"
 msgstr "用来确定肩膀和手臂的大小。在 VR 里站直时会测量"
 
-#: apps/openhouse-overlay/ui.cpp:2333
-#: apps/openhouse-overlay/ui.cpp:2555
+#: apps/openhouse-overlay/ui.cpp:2334
+#: apps/openhouse-overlay/ui.cpp:2556
 #, c-format
 msgid "%.0f cm"
 msgstr "%.0f 厘米"
 
-#: apps/openhouse-overlay/ui.cpp:2337
+#: apps/openhouse-overlay/ui.cpp:2338
 msgid "Run the setup again"
 msgstr "重新设置"
 
-#: apps/openhouse-overlay/ui.cpp:2343
+#: apps/openhouse-overlay/ui.cpp:2344
 msgid "Measure my legs"
 msgstr ""
 
-#: apps/openhouse-overlay/ui.cpp:2343
+#: apps/openhouse-overlay/ui.cpp:2344
 msgid "Stand up straight and still"
 msgstr ""
 
-#: apps/openhouse-overlay/ui.cpp:2344
+#: apps/openhouse-overlay/ui.cpp:2345
 msgid "Stand up straight and still for a moment"
 msgstr ""
 
-#: apps/openhouse-overlay/ui.cpp:2362
+#: apps/openhouse-overlay/ui.cpp:2363
 msgid "When a tracker loses tracking, like when you're under a blanket or lying on it, openhouse keeps it where it was and keeps turning it with its IMU instead of losing it."
 msgstr "追踪器失去追踪时，比如在被子下面或你躺在它上面，openhouse 不会丢掉它，而是让它停在原地，并用它的 IMU 继续转动。"
 
-#: apps/openhouse-overlay/ui.cpp:2365
+#: apps/openhouse-overlay/ui.cpp:2366
 msgid "If you set your tracker roles, covered trackers also move with your body. A covered foot follows your knee, a knee follows your waist and so on."
 msgstr "设置追踪器角色后，被遮挡的追踪器还会跟着身体动。被遮挡的脚跟着膝盖，膝盖跟着腰，以此类推。"
 
-#: apps/openhouse-overlay/ui.cpp:2368
+#: apps/openhouse-overlay/ui.cpp:2369
 msgid "What to expect"
 msgstr "需要知道的"
 
-#: apps/openhouse-overlay/ui.cpp:2369
+#: apps/openhouse-overlay/ui.cpp:2370
 msgid "It's an estimate, so the longer a tracker is covered, the more it drifts"
 msgstr "这是估算，遮挡越久偏移越多"
 
-#: apps/openhouse-overlay/ui.cpp:2370
+#: apps/openhouse-overlay/ui.cpp:2371
 msgid "Trackers are kept until they see the base stations again"
 msgstr ""
 
-#: apps/openhouse-overlay/ui.cpp:2371
+#: apps/openhouse-overlay/ui.cpp:2372
 msgid "Your chest, waist and arms need a headset. A streamed headset only works on SteamVR"
 msgstr "胸部、腰部和手臂需要头显。串流头显只在 SteamVR 上可用"
 
-#: apps/openhouse-overlay/ui.cpp:2372
+#: apps/openhouse-overlay/ui.cpp:2373
 msgid "Once light is back, the tracker slides back to where it really is"
 msgstr "光线恢复后，追踪器会回到真正的位置"
 
-#: apps/openhouse-overlay/ui.cpp:2435
+#: apps/openhouse-overlay/ui.cpp:2436
 #, c-format
 msgid "Step %d of %d"
 msgstr "第 %d / %d 步"
 
-#: apps/openhouse-overlay/ui.cpp:2483
+#: apps/openhouse-overlay/ui.cpp:2484
 msgid "How should your body be set up?"
 msgstr ""
 
-#: apps/openhouse-overlay/ui.cpp:2483
+#: apps/openhouse-overlay/ui.cpp:2484
 msgid "Automatic takes your roles, height and legs from your FBT calibration in VRChat. Manual works anywhere."
 msgstr ""
 
-#: apps/openhouse-overlay/ui.cpp:2486
+#: apps/openhouse-overlay/ui.cpp:2487
 msgid "Automatic"
 msgstr ""
 
-#: apps/openhouse-overlay/ui.cpp:2486
+#: apps/openhouse-overlay/ui.cpp:2487
 msgid "From VRChat"
 msgstr ""
 
-#: apps/openhouse-overlay/ui.cpp:2488
+#: apps/openhouse-overlay/ui.cpp:2489
 msgid "Manual"
 msgstr ""
 
-#: apps/openhouse-overlay/ui.cpp:2488
+#: apps/openhouse-overlay/ui.cpp:2489
 msgid "Pick roles yourself"
 msgstr ""
 
-#: apps/openhouse-overlay/ui.cpp:2491
+#: apps/openhouse-overlay/ui.cpp:2492
 msgid "VRChat's logs weren't found. Run VRChat once to use Automatic."
 msgstr ""
 
-#: apps/openhouse-overlay/ui.cpp:2492
+#: apps/openhouse-overlay/ui.cpp:2493
 msgid "Automatic needs IK Debug Logging turned on in VRChat."
 msgstr ""
 
-#: apps/openhouse-overlay/ui.cpp:2493
-#: apps/openhouse-overlay/ui.cpp:2513
+#: apps/openhouse-overlay/ui.cpp:2494
+#: apps/openhouse-overlay/ui.cpp:2514
 msgid "Settings > Tracking & IK > IK Debug Logging"
 msgstr ""
 
-#: apps/openhouse-overlay/ui.cpp:2500
+#: apps/openhouse-overlay/ui.cpp:2501
 msgid "Looking for VRChat"
 msgstr ""
 
-#: apps/openhouse-overlay/ui.cpp:2502
+#: apps/openhouse-overlay/ui.cpp:2503
 msgid "VRChat's logs weren't found. Start VRChat, then calibrate FBT."
 msgstr ""
 
-#: apps/openhouse-overlay/ui.cpp:2506
+#: apps/openhouse-overlay/ui.cpp:2507
 msgid "Stand up straight in the T-pose and confirm the calibration in VRChat."
 msgstr ""
 
-#: apps/openhouse-overlay/ui.cpp:2509
+#: apps/openhouse-overlay/ui.cpp:2510
 msgid "Waiting for VRChat"
 msgstr ""
 
-#: apps/openhouse-overlay/ui.cpp:2512
+#: apps/openhouse-overlay/ui.cpp:2513
 msgid "If you're having problems, check if IK Debug is enabled."
 msgstr ""
 
-#: apps/openhouse-overlay/ui.cpp:2518
+#: apps/openhouse-overlay/ui.cpp:2519
 msgid "Nothing from VRChat yet. Turn on IK Debug Logging, restart VRChat, then calibrate again."
 msgstr ""
 
-#: apps/openhouse-overlay/ui.cpp:2520
+#: apps/openhouse-overlay/ui.cpp:2521
 msgid "Wait again"
 msgstr ""
 
-#: apps/openhouse-overlay/ui.cpp:2522
+#: apps/openhouse-overlay/ui.cpp:2523
 msgid "Set up manually"
 msgstr ""
 
-#: apps/openhouse-overlay/ui.cpp:2526
+#: apps/openhouse-overlay/ui.cpp:2527
 msgid "Got your calibration from VRChat"
 msgstr ""
 
-#: apps/openhouse-overlay/ui.cpp:2528
+#: apps/openhouse-overlay/ui.cpp:2529
 msgid "VRChat's data is coming in"
 msgstr ""
 
-#: apps/openhouse-overlay/ui.cpp:2541
+#: apps/openhouse-overlay/ui.cpp:2542
 msgid "Legs not measured, stand still when you calibrate"
 msgstr ""
 
-#: apps/openhouse-overlay/ui.cpp:2544
+#: apps/openhouse-overlay/ui.cpp:2545
 msgid "Pick your tracker roles"
 msgstr "选择追踪器角色"
 
-#: apps/openhouse-overlay/ui.cpp:2544
+#: apps/openhouse-overlay/ui.cpp:2545
 msgid "Stand up straight and press Detect roles, or pick them yourself. Move a tracker to find it, it lights up in the list."
 msgstr ""
 
-#: apps/openhouse-overlay/ui.cpp:2545
-#: apps/openhouse-overlay/ui.cpp:2545
+#: apps/openhouse-overlay/ui.cpp:2546
+#: apps/openhouse-overlay/ui.cpp:2546
 msgid "Detect roles"
 msgstr ""
 
-#: apps/openhouse-overlay/ui.cpp:2548
+#: apps/openhouse-overlay/ui.cpp:2549
 msgid "No trackers connected. Turn them on and they show up here."
 msgstr "没有连接追踪器。打开后会显示在这里。"
 
-#: apps/openhouse-overlay/ui.cpp:2551
+#: apps/openhouse-overlay/ui.cpp:2552
 msgid "How tall are you?"
 msgstr "你多高？"
 
-#: apps/openhouse-overlay/ui.cpp:2551
+#: apps/openhouse-overlay/ui.cpp:2552
 msgid "This sizes your body. It doesn't have to be exact."
 msgstr ""
 
-#: apps/openhouse-overlay/ui.cpp:2564
+#: apps/openhouse-overlay/ui.cpp:2565
 #, c-format
 msgid "Use the measured %.0f cm"
 msgstr "使用测量的 %.0f cm"
 
-#: apps/openhouse-overlay/ui.cpp:2567
+#: apps/openhouse-overlay/ui.cpp:2568
 msgid "Measure your legs"
 msgstr ""
 
-#: apps/openhouse-overlay/ui.cpp:2567
+#: apps/openhouse-overlay/ui.cpp:2568
 msgid "Stand up straight and still, then press Measure."
 msgstr ""
 
-#: apps/openhouse-overlay/ui.cpp:2568
-#: apps/openhouse-overlay/ui.cpp:2570
+#: apps/openhouse-overlay/ui.cpp:2569
+#: apps/openhouse-overlay/ui.cpp:2571
 msgid "Measure"
 msgstr ""
 
-#: apps/openhouse-overlay/ui.cpp:2578
+#: apps/openhouse-overlay/ui.cpp:2579
 msgid "Measured before, you can measure again"
 msgstr ""
 
-#: apps/openhouse-overlay/ui.cpp:2581
+#: apps/openhouse-overlay/ui.cpp:2582
 msgid "Not measured yet"
 msgstr ""
 
-#: apps/openhouse-overlay/ui.cpp:2584
+#: apps/openhouse-overlay/ui.cpp:2585
 msgid "You're all set"
 msgstr "设置完成"
 
-#: apps/openhouse-overlay/ui.cpp:2584
+#: apps/openhouse-overlay/ui.cpp:2585
 msgid "You can change all of this on the Tracker estimation page later."
 msgstr "之后可以在追踪器估算页面修改这些。"
 
-#: apps/openhouse-overlay/ui.cpp:2598
+#: apps/openhouse-overlay/ui.cpp:2599
 msgid "Back"
 msgstr "返回"
 

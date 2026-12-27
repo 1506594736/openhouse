@@ -127,7 +127,7 @@ msgstr "接收器固件 %s，已是最新"
 
 #: apps/openhouse-updater/ui.cpp:764
 #: apps/openhouse-updater/ui.cpp:824
-#: apps/openhouse-updater/ui.cpp:1073
+#: apps/openhouse-updater/ui.cpp:1075
 msgid "Starting the update..."
 msgstr "正在开始更新…"
 
@@ -227,23 +227,27 @@ msgstr "无线模块 %d，插槽 %d"
 msgid "slot %d"
 msgstr "槽位 %d"
 
-#: apps/openhouse-updater/ui.cpp:1074
+#: apps/openhouse-updater/ui.cpp:1076
 msgid "Updated, restarting"
 msgstr "已更新，正在重启"
 
-#: apps/openhouse-updater/ui.cpp:1077
+#: apps/openhouse-updater/ui.cpp:1079
+msgid "Has its own devices, update it over USB"
+msgstr "已有自己的配对设备,请通过USB更新"
+
+#: apps/openhouse-updater/ui.cpp:1080
 msgid "Update available: update it on its own page"
 msgstr "有可用更新：请在其单独的页面中更新"
 
-#: apps/openhouse-updater/ui.cpp:1078
+#: apps/openhouse-updater/ui.cpp:1081
 msgid "Update available: plug it in here to update it"
 msgstr "有可用更新：在此插入即可更新"
 
-#: apps/openhouse-updater/ui.cpp:1084
+#: apps/openhouse-updater/ui.cpp:1087
 #, c-format
 msgid "Repeater %s"
 msgstr "中继器 %s"
 
-#: apps/openhouse-updater/ui.cpp:1087
+#: apps/openhouse-updater/ui.cpp:1090
 msgid "Retry"
 msgstr "重试"

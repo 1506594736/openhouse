@@ -13,19 +13,19 @@ msgstr ""
 "X-Language-Name: 한국어\n"
 "X-Generator: Poedit 3.10\n"
 
-#: apps/doorman-dongle-manager/dongle.cpp:1065
-#: apps/doorman-dongle-manager/dongle.cpp:1077
-#: apps/doorman-dongle-manager/dongle.cpp:1112
-#: apps/doorman-dongle-manager/dongle.cpp:1136
+#: apps/doorman-dongle-manager/dongle.cpp:1067
+#: apps/doorman-dongle-manager/dongle.cpp:1079
+#: apps/doorman-dongle-manager/dongle.cpp:1114
+#: apps/doorman-dongle-manager/dongle.cpp:1138
 msgid "the dongle didn't answer"
 msgstr "동글이 응답하지 않았습니다"
 
-#: apps/doorman-dongle-manager/dongle.cpp:1493
+#: apps/doorman-dongle-manager/dongle.cpp:1495
 #: apps/openhouse-installer/radio.cpp:943
 msgid "the dongle didn't start the update"
 msgstr "동글이 업데이트를 시작하지 않았습니다"
 
-#: apps/doorman-dongle-manager/dongle.cpp:1500
+#: apps/doorman-dongle-manager/dongle.cpp:1502
 #: apps/openhouse-installer/radio.cpp:950
 msgid "the new firmware didn't check out"
 msgstr "새 펌웨어 검증에 실패했습니다"
@@ -98,7 +98,7 @@ msgstr "리피터"
 #: apps/doorman-dongle-manager/ui.cpp:739
 #: apps/doorman-dongle-manager/ui.cpp:4711
 #: apps/openhouse-overlay/ui.cpp:373
-#: apps/openhouse-overlay/ui.cpp:1864
+#: apps/openhouse-overlay/ui.cpp:1865
 msgid "About"
 msgstr "정보"
 
@@ -138,7 +138,7 @@ msgstr "배터리"
 #: apps/doorman-dongle-manager/ui.cpp:1006
 #: apps/doorman-dongle-manager/ui.cpp:1461
 #: apps/openhouse-overlay/ui.cpp:1477
-#: apps/openhouse-overlay/ui.cpp:1545
+#: apps/openhouse-overlay/ui.cpp:1546
 msgid "Signal"
 msgstr "신호"
 
@@ -254,7 +254,7 @@ msgstr "업데이트 실패: %s"
 #: apps/doorman-dongle-manager/ui.cpp:1664
 #: apps/openhouse-overlay/ui.cpp:269
 #: apps/openhouse-overlay/ui.cpp:391
-#: apps/openhouse-overlay/ui.cpp:1730
+#: apps/openhouse-overlay/ui.cpp:1731
 msgid "Not connected"
 msgstr "연결 안 됨"
 
@@ -343,18 +343,18 @@ msgstr "firmwares 폴더에서 펌웨어를 찾을 수 없습니다"
 #: apps/openhouse-installer/ui.cpp:1934
 #: apps/openhouse-installer/ui.cpp:2570
 #: apps/openhouse-installer/ui.cpp:2603
-#: apps/openhouse-overlay/ui.cpp:2606
+#: apps/openhouse-overlay/ui.cpp:2607
 msgid "Next"
 msgstr "다음"
 
 #: apps/openhouse-installer/ui.cpp:1957
-#: apps/openhouse-overlay/ui.cpp:2599
+#: apps/openhouse-overlay/ui.cpp:2600
 msgid "Skip"
 msgstr "건너뛰기"
 
 #: apps/openhouse-installer/ui.cpp:2002
 #: apps/openhouse-installer/ui.cpp:2064
-#: apps/openhouse-overlay/ui.cpp:1884
+#: apps/openhouse-overlay/ui.cpp:1885
 msgid "Reinstall"
 msgstr "다시 설치"
 
@@ -391,7 +391,7 @@ msgstr "Tundra 수신기"
 #: apps/openhouse-installer/ui.cpp:2461
 #: apps/openhouse-installer/ui.cpp:2483
 #: apps/openhouse-installer/ui.cpp:3108
-#: apps/openhouse-overlay/ui.cpp:2486
+#: apps/openhouse-overlay/ui.cpp:2487
 msgid "Recommended"
 msgstr "권장"
 
@@ -460,7 +460,7 @@ msgid "Manage base stations"
 msgstr "베이스 스테이션 관리"
 
 #: apps/openhouse-overlay/ui.cpp:1471
-#: apps/openhouse-updater/ui.cpp:1056
+#: apps/openhouse-updater/ui.cpp:1058
 msgid "Repeaters"
 msgstr "리피터"
 

@@ -126,7 +126,7 @@ msgstr "Dongle firmware'i %s, güncel"
 
 #: apps/openhouse-updater/ui.cpp:764
 #: apps/openhouse-updater/ui.cpp:824
-#: apps/openhouse-updater/ui.cpp:1073
+#: apps/openhouse-updater/ui.cpp:1075
 msgid "Starting the update..."
 msgstr "Güncelleme başlıyor..."
 
@@ -226,23 +226,27 @@ msgstr "radyo %d, yuva %d"
 msgid "slot %d"
 msgstr "slot %d"
 
-#: apps/openhouse-updater/ui.cpp:1074
+#: apps/openhouse-updater/ui.cpp:1076
 msgid "Updated, restarting"
 msgstr "Güncellendi, yeniden başlıyor"
 
-#: apps/openhouse-updater/ui.cpp:1077
+#: apps/openhouse-updater/ui.cpp:1079
+msgid "Has its own devices, update it over USB"
+msgstr "Kendine ait cihazları var, USB ile güncelle"
+
+#: apps/openhouse-updater/ui.cpp:1080
 msgid "Update available: update it on its own page"
 msgstr "Güncelleme var, kendi sayfasından güncelle"
 
-#: apps/openhouse-updater/ui.cpp:1078
+#: apps/openhouse-updater/ui.cpp:1081
 msgid "Update available: plug it in here to update it"
 msgstr "Güncelleme var, güncellemek için buraya tak"
 
-#: apps/openhouse-updater/ui.cpp:1084
+#: apps/openhouse-updater/ui.cpp:1087
 #, c-format
 msgid "Repeater %s"
 msgstr "Repeater %s"
 
-#: apps/openhouse-updater/ui.cpp:1087
+#: apps/openhouse-updater/ui.cpp:1090
 msgid "Retry"
 msgstr "Tekrar dene"

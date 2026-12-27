@@ -13,94 +13,98 @@ msgstr "ドングルに名前を保存しました"
 msgid "the dongle didn't take the name"
 msgstr "ドングルにこの名前を設定できませんでした"
 
-#: apps/doorman-dongle-manager/dongle.cpp:919
+#: apps/doorman-dongle-manager/dongle.cpp:920
 msgid "the repeater didn't answer (update its firmware by cable once)"
 msgstr "リピーターから応答がありません。まず USB ケーブルで繋いでファームウェアを一度更新してください"
 
-#: apps/doorman-dongle-manager/dongle.cpp:946
+#: apps/doorman-dongle-manager/dongle.cpp:930
+msgid "it has its own devices, update it over USB"
+msgstr "専用のデバイスがあるため、USBで更新してください"
+
+#: apps/doorman-dongle-manager/dongle.cpp:948
 msgid "the new firmware didn't check out; it keeps its firmware"
 msgstr "新しいファームウェアを検証できませんでした。リピーターは現在のファームウェアを引き続き使用します"
 
-#: apps/doorman-dongle-manager/dongle.cpp:947
+#: apps/doorman-dongle-manager/dongle.cpp:949
 msgid "Done: the repeater restarts with the new firmware"
 msgstr "更新が完了しました。リピーターが新しいファームウェアで再起動します"
 
-#: apps/doorman-dongle-manager/dongle.cpp:1077
+#: apps/doorman-dongle-manager/dongle.cpp:1079
 msgid "Pairing stopped"
 msgstr "ペアリングを停止しました"
 
-#: apps/doorman-dongle-manager/dongle.cpp:1112
+#: apps/doorman-dongle-manager/dongle.cpp:1114
 msgid "Unpaired"
 msgstr "ペアリングを解除しました"
 
-#: apps/doorman-dongle-manager/dongle.cpp:1136
+#: apps/doorman-dongle-manager/dongle.cpp:1138
 msgid "Renamed"
 msgstr "名前を変更しました"
 
-#: apps/doorman-dongle-manager/dongle.cpp:1144
+#: apps/doorman-dongle-manager/dongle.cpp:1146
 msgid "Every slot unpaired"
 msgstr "すべてのスロットのペアリングを解除しました"
 
-#: apps/doorman-dongle-manager/dongle.cpp:1144
+#: apps/doorman-dongle-manager/dongle.cpp:1146
 #, c-format
 msgid "Slot %d unpaired"
 msgstr "スロット %d のペアリングを解除しました"
 
-#: apps/doorman-dongle-manager/dongle.cpp:1152
+#: apps/doorman-dongle-manager/dongle.cpp:1154
 #, c-format
 msgid "Power off sent to slot %d"
 msgstr "スロット %d のデバイスに電源オフの指示を送信しました"
 
-#: apps/doorman-dongle-manager/dongle.cpp:1162
+#: apps/doorman-dongle-manager/dongle.cpp:1164
 msgid "Nothing is on"
 msgstr ""
 
-#: apps/doorman-dongle-manager/dongle.cpp:1169
+#: apps/doorman-dongle-manager/dongle.cpp:1171
 #, c-format
 msgid "Turning off %d devices"
 msgstr ""
 
-#: apps/doorman-dongle-manager/dongle.cpp:1176
+#: apps/doorman-dongle-manager/dongle.cpp:1178
 msgid "Compatibility Mode on"
 msgstr ""
 
-#: apps/doorman-dongle-manager/dongle.cpp:1176
+#: apps/doorman-dongle-manager/dongle.cpp:1178
 msgid "Compatibility Mode off"
 msgstr ""
 
-#: apps/doorman-dongle-manager/dongle.cpp:1182
+#: apps/doorman-dongle-manager/dongle.cpp:1184
 msgid "the dongle refused it (update its firmware)"
 msgstr ""
 
-#: apps/doorman-dongle-manager/dongle.cpp:1184
+#: apps/doorman-dongle-manager/dongle.cpp:1186
 msgid "Compatibility Mode on, the dongle restarts"
 msgstr ""
 
-#: apps/doorman-dongle-manager/dongle.cpp:1184
+#: apps/doorman-dongle-manager/dongle.cpp:1186
 msgid "Compatibility Mode off, the dongle restarts"
 msgstr ""
 
-#: apps/doorman-dongle-manager/dongle.cpp:1474
+#: apps/doorman-dongle-manager/dongle.cpp:1476
 msgid "Dongle restarting"
 msgstr "ドングルを再起動しています"
 
-#: apps/doorman-dongle-manager/dongle.cpp:1481
+#: apps/doorman-dongle-manager/dongle.cpp:1483
 msgid "Dongle in update mode"
 msgstr "ドングルが更新モードに入りました"
 
-#: apps/doorman-dongle-manager/dongle.cpp:1497
+#: apps/doorman-dongle-manager/dongle.cpp:1499
 msgid "writing failed"
 msgstr "書き込みに失敗しました"
 
-#: apps/doorman-dongle-manager/dongle.cpp:1501
+#: apps/doorman-dongle-manager/dongle.cpp:1503
 msgid "Done: the dongle restarts with the new firmware"
 msgstr "更新が完了しました。ドングルが新しいファームウェアで再起動します"
 
-#: apps/doorman-dongle-manager/dongle.cpp:1534
+#: apps/doorman-dongle-manager/dongle.cpp:1536
 msgid "it's paired with another dongle's key: pair it again, then it updates"
 msgstr "別のドングルのキーでペアリングされています。もう一度ペアリングすると更新されます"
 
-#: apps/doorman-dongle-manager/dongle.cpp:1539
+#: apps/doorman-dongle-manager/dongle.cpp:1541
 msgid "the device didn't answer (is it on?)"
 msgstr "デバイスから応答がありません。電源が入っているか確認してください"
 

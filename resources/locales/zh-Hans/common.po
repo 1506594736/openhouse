@@ -5,19 +5,19 @@ msgstr ""
 "X-Language-Name: 简体中文\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: apps/doorman-dongle-manager/dongle.cpp:1065
-#: apps/doorman-dongle-manager/dongle.cpp:1077
-#: apps/doorman-dongle-manager/dongle.cpp:1112
-#: apps/doorman-dongle-manager/dongle.cpp:1136
+#: apps/doorman-dongle-manager/dongle.cpp:1067
+#: apps/doorman-dongle-manager/dongle.cpp:1079
+#: apps/doorman-dongle-manager/dongle.cpp:1114
+#: apps/doorman-dongle-manager/dongle.cpp:1138
 msgid "the dongle didn't answer"
 msgstr "接收器未响应"
 
-#: apps/doorman-dongle-manager/dongle.cpp:1493
+#: apps/doorman-dongle-manager/dongle.cpp:1495
 #: apps/openhouse-installer/radio.cpp:943
 msgid "the dongle didn't start the update"
 msgstr "接收器未开始更新"
 
-#: apps/doorman-dongle-manager/dongle.cpp:1500
+#: apps/doorman-dongle-manager/dongle.cpp:1502
 #: apps/openhouse-installer/radio.cpp:950
 msgid "the new firmware didn't check out"
 msgstr "新固件校验失败"
@@ -90,7 +90,7 @@ msgstr "中继器"
 #: apps/doorman-dongle-manager/ui.cpp:739
 #: apps/doorman-dongle-manager/ui.cpp:4711
 #: apps/openhouse-overlay/ui.cpp:373
-#: apps/openhouse-overlay/ui.cpp:1864
+#: apps/openhouse-overlay/ui.cpp:1865
 msgid "About"
 msgstr "关于"
 
@@ -130,7 +130,7 @@ msgstr "电量"
 #: apps/doorman-dongle-manager/ui.cpp:1006
 #: apps/doorman-dongle-manager/ui.cpp:1461
 #: apps/openhouse-overlay/ui.cpp:1477
-#: apps/openhouse-overlay/ui.cpp:1545
+#: apps/openhouse-overlay/ui.cpp:1546
 msgid "Signal"
 msgstr "信号"
 
@@ -246,7 +246,7 @@ msgstr "更新失败：%s"
 #: apps/doorman-dongle-manager/ui.cpp:1664
 #: apps/openhouse-overlay/ui.cpp:269
 #: apps/openhouse-overlay/ui.cpp:391
-#: apps/openhouse-overlay/ui.cpp:1730
+#: apps/openhouse-overlay/ui.cpp:1731
 msgid "Not connected"
 msgstr "未连接"
 
@@ -335,18 +335,18 @@ msgstr "在 firmwares 文件夹中未找到固件"
 #: apps/openhouse-installer/ui.cpp:1934
 #: apps/openhouse-installer/ui.cpp:2570
 #: apps/openhouse-installer/ui.cpp:2603
-#: apps/openhouse-overlay/ui.cpp:2606
+#: apps/openhouse-overlay/ui.cpp:2607
 msgid "Next"
 msgstr "下一步"
 
 #: apps/openhouse-installer/ui.cpp:1957
-#: apps/openhouse-overlay/ui.cpp:2599
+#: apps/openhouse-overlay/ui.cpp:2600
 msgid "Skip"
 msgstr "跳过"
 
 #: apps/openhouse-installer/ui.cpp:2002
 #: apps/openhouse-installer/ui.cpp:2064
-#: apps/openhouse-overlay/ui.cpp:1884
+#: apps/openhouse-overlay/ui.cpp:1885
 msgid "Reinstall"
 msgstr "重新安装"
 
@@ -383,7 +383,7 @@ msgstr "Tundra 接收器"
 #: apps/openhouse-installer/ui.cpp:2461
 #: apps/openhouse-installer/ui.cpp:2483
 #: apps/openhouse-installer/ui.cpp:3108
-#: apps/openhouse-overlay/ui.cpp:2486
+#: apps/openhouse-overlay/ui.cpp:2487
 msgid "Recommended"
 msgstr "推荐"
 
@@ -452,7 +452,7 @@ msgid "Manage base stations"
 msgstr "管理基站"
 
 #: apps/openhouse-overlay/ui.cpp:1471
-#: apps/openhouse-updater/ui.cpp:1056
+#: apps/openhouse-updater/ui.cpp:1058
 msgid "Repeaters"
 msgstr "中继器"
 

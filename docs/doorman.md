@@ -147,7 +147,7 @@ Pairing a device that is also plugged in by USB is fine: openhouse uses the cabl
 
 A repeater is a second dongle placed somewhere else in the room. It listens to your devices, and when your main dongle misses an answer from a device, the repeater hands that answer over. It helps when a device keeps dropping in one part of the room, like behind you or when you're lying down.
 
-**Repeaters do not require any setup.** Any Doorman dongle that has nothing connected to it becomes a repeater by itself as soon as it hears a dongle with devices. A dongle with no pairings at all starts looking for one right after you plug it in. Once one of its own devices turns on, or you pair something to it, it goes back to being a normal dongle.
+**Repeaters do not require any setup.** Any Doorman dongle that has nothing connected to it becomes a repeater by itself as soon as it hears a dongle with devices. A dongle with no pairings at all starts looking for one right after you plug it in. Once one of its own devices turns on, or you pair something to it (from SteamVR, the overlay or the dongle manager), it goes back to being a normal dongle.
 
 - A main dongle can use up to 2 repeaters (**R1** and **R2** in the dongle manager)
 - The repeater only works while some device is losing answers. When nothing is lost it stays on standby
@@ -212,7 +212,7 @@ The updater shows each dongle with its paired devices and its repeaters, and wha
 1. **Turn on every device paired to that dongle**, so their radios are updated too. A device that's off shows up as **Off** and is skipped.
 2. Click **Update**.
 
-Each device restarts when it's done (except for 1.0 trackers and original HTC Vive controllers). If a device does not restart automatically or does not work properly, turn it off and turn it back on. Repeaters are updated over the air through their main dongle, so they don't have to be plugged in. If a device update fails and does not connect to the dongle anymore, plug it in with a cable and flash it from **Flash Firmware** (Wired).
+Each device restarts when it's done (except for 1.0 trackers and original HTC Vive controllers). If a device does not restart automatically or does not work properly, turn it off and turn it back on. Repeaters are updated over the air through their main dongle, so they don't have to be plugged in. A repeater with its own devices paired to it is left alone, since it may belong to another PC. Update it over USB instead. If a device update fails and does not connect to the dongle anymore, plug it in with a cable and flash it from **Flash Firmware** (Wired).
 
 Dongles keep two copies of their firmware and switch to the new one only after it has been fully written and checked, so an interrupted update doesn't break the dongle
 

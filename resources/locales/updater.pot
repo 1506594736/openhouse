@@ -124,7 +124,7 @@ msgstr ""
 
 #: apps/openhouse-updater/ui.cpp:764
 #: apps/openhouse-updater/ui.cpp:824
-#: apps/openhouse-updater/ui.cpp:1073
+#: apps/openhouse-updater/ui.cpp:1075
 msgid "Starting the update..."
 msgstr ""
 
@@ -224,23 +224,27 @@ msgstr ""
 msgid "slot %d"
 msgstr ""
 
-#: apps/openhouse-updater/ui.cpp:1074
+#: apps/openhouse-updater/ui.cpp:1076
 msgid "Updated, restarting"
 msgstr ""
 
-#: apps/openhouse-updater/ui.cpp:1077
+#: apps/openhouse-updater/ui.cpp:1079
+msgid "Has its own devices, update it over USB"
+msgstr ""
+
+#: apps/openhouse-updater/ui.cpp:1080
 msgid "Update available: update it on its own page"
 msgstr ""
 
-#: apps/openhouse-updater/ui.cpp:1078
+#: apps/openhouse-updater/ui.cpp:1081
 msgid "Update available: plug it in here to update it"
 msgstr ""
 
-#: apps/openhouse-updater/ui.cpp:1084
+#: apps/openhouse-updater/ui.cpp:1087
 #, c-format
 msgid "Repeater %s"
 msgstr ""
 
-#: apps/openhouse-updater/ui.cpp:1087
+#: apps/openhouse-updater/ui.cpp:1090
 msgid "Retry"
 msgstr ""

@@ -127,7 +127,7 @@ msgstr "ドングルファームウェア %s、最新です"
 
 #: apps/openhouse-updater/ui.cpp:764
 #: apps/openhouse-updater/ui.cpp:824
-#: apps/openhouse-updater/ui.cpp:1073
+#: apps/openhouse-updater/ui.cpp:1075
 msgid "Starting the update..."
 msgstr "更新を開始しています…"
 
@@ -227,23 +227,27 @@ msgstr "無線機 %d、スロット %d"
 msgid "slot %d"
 msgstr "スロット %d"
 
-#: apps/openhouse-updater/ui.cpp:1074
+#: apps/openhouse-updater/ui.cpp:1076
 msgid "Updated, restarting"
 msgstr "更新完了、再起動中"
 
-#: apps/openhouse-updater/ui.cpp:1077
+#: apps/openhouse-updater/ui.cpp:1079
+msgid "Has its own devices, update it over USB"
+msgstr "専用のデバイスがあるため、USBで更新してください"
+
+#: apps/openhouse-updater/ui.cpp:1080
 msgid "Update available: update it on its own page"
 msgstr "更新あり：個別ページで更新してください"
 
-#: apps/openhouse-updater/ui.cpp:1078
+#: apps/openhouse-updater/ui.cpp:1081
 msgid "Update available: plug it in here to update it"
 msgstr "更新あり：ここに差し込んで更新してください"
 
-#: apps/openhouse-updater/ui.cpp:1084
+#: apps/openhouse-updater/ui.cpp:1087
 #, c-format
 msgid "Repeater %s"
 msgstr "リピーター %s"
 
-#: apps/openhouse-updater/ui.cpp:1087
+#: apps/openhouse-updater/ui.cpp:1090
 msgid "Retry"
 msgstr "再試行"

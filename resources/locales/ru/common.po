@@ -5,19 +5,19 @@ msgstr ""
 "X-Language-Name: Русский\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
 
-#: apps/doorman-dongle-manager/dongle.cpp:1065
-#: apps/doorman-dongle-manager/dongle.cpp:1077
-#: apps/doorman-dongle-manager/dongle.cpp:1112
-#: apps/doorman-dongle-manager/dongle.cpp:1136
+#: apps/doorman-dongle-manager/dongle.cpp:1067
+#: apps/doorman-dongle-manager/dongle.cpp:1079
+#: apps/doorman-dongle-manager/dongle.cpp:1114
+#: apps/doorman-dongle-manager/dongle.cpp:1138
 msgid "the dongle didn't answer"
 msgstr "донгл не ответил"
 
-#: apps/doorman-dongle-manager/dongle.cpp:1493
+#: apps/doorman-dongle-manager/dongle.cpp:1495
 #: apps/openhouse-installer/radio.cpp:943
 msgid "the dongle didn't start the update"
 msgstr "донгл не начал обновление"
 
-#: apps/doorman-dongle-manager/dongle.cpp:1500
+#: apps/doorman-dongle-manager/dongle.cpp:1502
 #: apps/openhouse-installer/radio.cpp:950
 msgid "the new firmware didn't check out"
 msgstr "новая прошивка не прошла проверку"
@@ -90,7 +90,7 @@ msgstr "Ретранслятор"
 #: apps/doorman-dongle-manager/ui.cpp:739
 #: apps/doorman-dongle-manager/ui.cpp:4711
 #: apps/openhouse-overlay/ui.cpp:373
-#: apps/openhouse-overlay/ui.cpp:1864
+#: apps/openhouse-overlay/ui.cpp:1865
 msgid "About"
 msgstr "О программе"
 
@@ -130,7 +130,7 @@ msgstr "Заряд"
 #: apps/doorman-dongle-manager/ui.cpp:1006
 #: apps/doorman-dongle-manager/ui.cpp:1461
 #: apps/openhouse-overlay/ui.cpp:1477
-#: apps/openhouse-overlay/ui.cpp:1545
+#: apps/openhouse-overlay/ui.cpp:1546
 msgid "Signal"
 msgstr "Сигнал"
 
@@ -246,7 +246,7 @@ msgstr "Не удалось обновить: %s"
 #: apps/doorman-dongle-manager/ui.cpp:1664
 #: apps/openhouse-overlay/ui.cpp:269
 #: apps/openhouse-overlay/ui.cpp:391
-#: apps/openhouse-overlay/ui.cpp:1730
+#: apps/openhouse-overlay/ui.cpp:1731
 msgid "Not connected"
 msgstr "Нет подключения"
 
@@ -335,18 +335,18 @@ msgstr "прошивка не найдена в папке firmwares"
 #: apps/openhouse-installer/ui.cpp:1934
 #: apps/openhouse-installer/ui.cpp:2570
 #: apps/openhouse-installer/ui.cpp:2603
-#: apps/openhouse-overlay/ui.cpp:2606
+#: apps/openhouse-overlay/ui.cpp:2607
 msgid "Next"
 msgstr "Далее"
 
 #: apps/openhouse-installer/ui.cpp:1957
-#: apps/openhouse-overlay/ui.cpp:2599
+#: apps/openhouse-overlay/ui.cpp:2600
 msgid "Skip"
 msgstr "Пропустить"
 
 #: apps/openhouse-installer/ui.cpp:2002
 #: apps/openhouse-installer/ui.cpp:2064
-#: apps/openhouse-overlay/ui.cpp:1884
+#: apps/openhouse-overlay/ui.cpp:1885
 msgid "Reinstall"
 msgstr "Переустановить"
 
@@ -383,7 +383,7 @@ msgstr "Приёмник Tundra"
 #: apps/openhouse-installer/ui.cpp:2461
 #: apps/openhouse-installer/ui.cpp:2483
 #: apps/openhouse-installer/ui.cpp:3108
-#: apps/openhouse-overlay/ui.cpp:2486
+#: apps/openhouse-overlay/ui.cpp:2487
 msgid "Recommended"
 msgstr "Рекомендуется"
 
@@ -452,7 +452,7 @@ msgid "Manage base stations"
 msgstr "Управление базовыми станциями"
 
 #: apps/openhouse-overlay/ui.cpp:1471
-#: apps/openhouse-updater/ui.cpp:1056
+#: apps/openhouse-updater/ui.cpp:1058
 msgid "Repeaters"
 msgstr "Ретрансляторы"
 

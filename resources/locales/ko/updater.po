@@ -135,7 +135,7 @@ msgstr "현재 동글 펌웨어 %s, 최신 버전"
 
 #: apps/openhouse-updater/ui.cpp:764
 #: apps/openhouse-updater/ui.cpp:824
-#: apps/openhouse-updater/ui.cpp:1073
+#: apps/openhouse-updater/ui.cpp:1075
 msgid "Starting the update..."
 msgstr "업데이트 시작 중..."
 
@@ -235,23 +235,27 @@ msgstr "무선기 %d, 슬롯 %d"
 msgid "slot %d"
 msgstr "슬롯 %d"
 
-#: apps/openhouse-updater/ui.cpp:1074
+#: apps/openhouse-updater/ui.cpp:1076
 msgid "Updated, restarting"
 msgstr "업데이트됨, 재시작 중"
 
-#: apps/openhouse-updater/ui.cpp:1077
+#: apps/openhouse-updater/ui.cpp:1079
+msgid "Has its own devices, update it over USB"
+msgstr "자체 기기가 있으니 USB로 업데이트하세요"
+
+#: apps/openhouse-updater/ui.cpp:1080
 msgid "Update available: update it on its own page"
 msgstr "업데이트 있음: 해당 페이지에서 업데이트하세요"
 
-#: apps/openhouse-updater/ui.cpp:1078
+#: apps/openhouse-updater/ui.cpp:1081
 msgid "Update available: plug it in here to update it"
 msgstr "업데이트 있음: 여기에 연결해서 업데이트하세요"
 
-#: apps/openhouse-updater/ui.cpp:1084
+#: apps/openhouse-updater/ui.cpp:1087
 #, c-format
 msgid "Repeater %s"
 msgstr "리피터 %s"
 
-#: apps/openhouse-updater/ui.cpp:1087
+#: apps/openhouse-updater/ui.cpp:1090
 msgid "Retry"
 msgstr "다시 시도"
