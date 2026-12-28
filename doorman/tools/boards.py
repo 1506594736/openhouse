@@ -131,16 +131,6 @@ def header(b):
         mosi, sck = pin(b, ws['mosi'], 'ws2812 mosi'), pin(b, ws['sck'], 'ws2812 sck')
         lines += [f'#define BOARD_WS2812_MOSI_PIN {mosi[0] * 32 + mosi[1]}',
                   f'#define BOARD_WS2812_SCK_PIN {sck[0] * 32 + sck[1]}']
-    button = b.get('button')
-    lines.append(f'#define BOARD_HAS_BUTTON {int(button is not None)}')
-    if button is not None:
-        port, n = pin(b, button['pin'], 'button pin')
-        pulls = {'up': 'Pullup', 'down': 'Pulldown', 'none': 'Disabled'}
-        if not isinstance(button.get('active_low'), bool) or button.get('pull') not in pulls:
-            sys.exit(f'boards: {b["name"]}: button requires boolean active_low and pull up, down or none')
-        lines += [f'#define BOARD_BUTTON_PORT {port}', f'#define BOARD_BUTTON_PIN {n}',
-                  f'#define BOARD_BUTTON_ACTIVE_LOW {int(button["active_low"])}',
-                  f'#define BOARD_BUTTON_PULL GPIO_PIN_CNF_PULL_{pulls[button["pull"]]}']
     lines.append(f'#define BOARD_HAS_FEM {int(fem is not None)}')
     if fem is not None:   # GPIOTE takes port * 32 + pin
         ctx, crx = pin(b, fem['ctx'], 'fem ctx'), pin(b, fem['crx'], 'fem crx')

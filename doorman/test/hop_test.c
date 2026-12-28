@@ -57,7 +57,6 @@ static NRF_NVMC_Type *test_nvmc(void)
 #undef BOARD_PAIR_PAGE
 #define BOARD_PAIR_PAGE test_pair_page
 #include "../dongle-fw/src/link.c"
-#include "button_actions.h"
 
 /* main.c's: this test links link.c alone; the USB interface count is the full DONGLE_NIF (no compatibility/fail-safe). */
 int usb_nif(void) { return DONGLE_NIF; }
@@ -2766,30 +2765,9 @@ static int run_storm(void)
   return fails != 0;
 }
 
-static void test_button_actions(void)
-{
-  ms_ticks = 1234;
-  CHECK(button_apply(BUTTON_EVENT_CLICK) && link_enabled() && !link_pairing(), "show status");
-  CHECK(!button_apply(BUTTON_EVENT_RELEASE), "release is inert");
-  CHECK(button_apply(BUTTON_EVENT_DOUBLE_CLICK) && link_pairing(), "open pairing");
-  CHECK(pairing_until_ms == 31234 && pair_target == 0xFF && !pair_any && !pair_replace, "normal pairing");
-  ms_ticks = 31234;
-  CHECK(!link_pairing(), "pairing timeout");
-  pair_target = 1; pairing_until_ms = 40000;
-  CHECK(button_apply(BUTTON_EVENT_DOUBLE_CLICK) && pair_target == 1 && pairing_until_ms == 40000, "preserve host selection");
-  CHECK(!button_apply(BUTTON_EVENT_CLICK | BUTTON_EVENT_LONG_PRESS) && !link_enabled() && !link_pairing(), "stop radio");
-  CHECK(!button_apply(BUTTON_EVENT_DOUBLE_CLICK) && !link_enabled() && !link_pairing(), "no pairing while off");
-  CHECK(button_apply(BUTTON_EVENT_CLICK) && link_enabled() && !link_pairing(), "resume radio");
-  pairs.r.role = 1;
-  CHECK(!button_apply(BUTTON_EVENT_DOUBLE_CLICK) && !link_pairing(), "repeater refuses pairing");
-  pairs.r.role = 0;
-  ms_ticks = 0;
-}
-
 int main(int argc, char **argv)
 {
   if (argc > 1 && !strcmp(argv[1], "storm")) return run_storm();
-  test_button_actions();
   test_master_equal(0, 20000);
   test_master_equal(1, 20000);
   printf("  all 16: 2 x 20000 rounds against master's rule\n");

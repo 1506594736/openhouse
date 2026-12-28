@@ -26,7 +26,6 @@ Doorman is completely optional. Valve and HTC dongles keep working the same way,
     - [Valve Index](#valve-index)
   - [Flashing your devices](#flashing-your-devices)
   - [Pairing](#pairing)
-  - [NekoNya SW0 button](#nekonya-sw0-button)
   - [Repeaters](#repeaters)
   - [The dongle manager](#the-dongle-manager)
   - [Updating](#updating)
@@ -143,14 +142,6 @@ A Doorman dongle has 10 slots, one device each. You can pair in three ways:
 Then put the device into pairing mode the usual way (hold the system/power button until the LED blinks blue). Devices without working buttons can still be paired from the dongle manager.
 
 Pairing a device that is also plugged in by USB is fine: openhouse uses the cable while it's plugged in, and the radio when it isn't.
-
-## NekoNya SW0 button
-
-On a NekoNya receiver with this firmware, SW0 controls the radio and the normal status LED.
-
-- **Click once** to show the status LED for another 60 seconds. If the radio is off, this also turns it back on. Allow 300 ms after release for the receiver to distinguish a single click from a double click.
-- **Click twice** within 300 ms while the radio is on to open normal pairing for 30 seconds. Put the tracker or controller into pairing mode too. An existing pairing window keeps its original target and timeout. A receiver configured as a dedicated repeater cannot open pairing.
-- **Hold for 3 seconds** to end pairing and turn off the radio, its front-end amplifier and the status LED. USB stays active and saved pairings are preserved. The radio starts enabled on reboot.
 
 ## Repeaters
 

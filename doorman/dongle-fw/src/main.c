@@ -11,40 +11,6 @@
 #include "ohsign.h"
 #include "ohsign_key.h"   /* build/, from scripts/ohsign.py: the signing key (none: a test build) */
 
-#if BOARD_HAS_BUTTON
-#include "button_actions.h"
-#define BUTTON_GPIO (BOARD_BUTTON_PORT ? NRF_P1 : NRF_P0)
-static button_state_t button;
-/* Diagnostic counters for the on-board button. */
-static volatile struct {
-    uint32_t pin_config, down, clicks, doubles, holds, releases;
-} sw0_stats;
-
-static void button_init(void)
-{
-    BUTTON_GPIO->PIN_CNF[BOARD_BUTTON_PIN] =
-        (GPIO_PIN_CNF_DIR_Input << GPIO_PIN_CNF_DIR_Pos) |
-        (GPIO_PIN_CNF_INPUT_Connect << GPIO_PIN_CNF_INPUT_Pos) |
-        (BOARD_BUTTON_PULL << GPIO_PIN_CNF_PULL_Pos);
-    sw0_stats.pin_config = BUTTON_GPIO->PIN_CNF[BOARD_BUTTON_PIN];
-}
-
-static uint8_t button_poll(uint32_t now)
-{
-    static uint32_t last;
-    if (now == last) return 0;
-    last = now;
-    const uint8_t level = (BUTTON_GPIO->IN >> BOARD_BUTTON_PIN) & 1u;
-    const uint8_t events = button_sample(&button, now, level ^ BOARD_BUTTON_ACTIVE_LOW);
-    sw0_stats.down = button.down;
-    if (events & BUTTON_EVENT_CLICK) sw0_stats.clicks++;
-    if (events & BUTTON_EVENT_DOUBLE_CLICK) sw0_stats.doubles++;
-    if (events & BUTTON_EVENT_LONG_PRESS) sw0_stats.holds++;
-    if (events & BUTTON_EVENT_RELEASE) sw0_stats.releases++;
-    return events;
-}
-#endif
-
 #ifndef VARIANT_SD
 #error "build with -DVARIANT_SD=0 or 1"
 #endif
@@ -669,9 +635,6 @@ int main(void) {
 
     link_init();
     link_set_idle_hook(usb_service);
-#if BOARD_HAS_BUTTON
-    button_init();
-#endif
     if (link_compat()) usb_mode = USB_COMPAT;
 
     tud_init(0);                            /* tusb_init() is a no-op without CFG_TUSB_RHPORT0_MODE */
@@ -689,10 +652,6 @@ int main(void) {
 #endif
         hb_ms = ms_ticks;
         usb_task();
-#if BOARD_HAS_BUTTON
-        const uint8_t events = button_poll(ms_ticks);
-        const int show_status = events && !safe_mode && button_apply(events);
-#endif
         failsafe_check();
         if (ms_ticks > 10000 && NRF_POWER->GPREGRET2 && !safe_mode) NRF_POWER->GPREGRET2 = 0;   /* stable: not a quick crash */
         if (!safe_mode) link_poll();        /* one TDMA cycle; services USB through usb_service() */
@@ -736,13 +695,7 @@ int main(void) {
         static uint32_t shown = ~0u, changed_ms;
         const uint32_t state = link_led_state() | (tud_mounted() ? 0x80000000u : 0);
         if (state != shown) { shown = state; changed_ms = ms_ticks; }
-#if BOARD_HAS_BUTTON
-        if (show_status) changed_ms = ms_ticks;
-#endif
-        int awake = link_led_always() || link_pairing() || ms_ticks - changed_ms < 60000u;
-#if BOARD_HAS_BUTTON
-        if (!link_enabled()) awake = 0;
-#endif
+        const int awake = link_led_always() || link_pairing() || ms_ticks - changed_ms < 60000u;
         const uint8_t pl = pulse(ms_ticks, 2000);
         const uint8_t pl1 = pulse(ms_ticks, 1000);
         const uint8_t pl05 = pulse(ms_ticks, 500);

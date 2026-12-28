@@ -2702,7 +2702,6 @@ uint32_t link_led_state(void)
   for (int i = 0; i < DML_SLOTS; i++) if ((pairs.used >> i) & 1 && sl[i].active) connected |= 1u << i;
   return connected;
 }
-int link_enabled(void) { return link_on != 0; }
 int link_pairing(void) { return ms_ticks < pairing_until_ms; }
 
 /* ---------------- main-loop entry points ---------------- */
